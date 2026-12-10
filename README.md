@@ -6,8 +6,7 @@ I build software across web, mobile, and desktop — currently focused on AI-dri
 
 ---
 
-### 🚀 Currently Working On
-- **AI Desktop Companion** — an intelligent desktop assistant designed to make everyday computing smarter and more interactive.
+
 
 ### 🛠️ Tech Stack
 
